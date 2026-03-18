@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enquete</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <section id="vote-section">
+        <h1 id="poll-title"></h1>
+        <div id="options-list"></div>
+        <button id="vote-btn">Votar</button>
+      </section>
+
+      <section id="results-section" hidden>
+        <h2 id="results-title"></h2>
+        <canvas id="results-chart"></canvas>
+      </section>
+
+      <section id="error-section" hidden>
+        <p id="error-msg"></p>
+      </section>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="poll.js"></script>
+</body>
+</html>

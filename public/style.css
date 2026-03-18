@@ -1,0 +1,152 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+#options-container {
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.btn-primary,
+button[type="submit"] {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover,
+button[type="submit"]:hover {
+  background: #1d4ed8;
+}
+
+#add-option {
+  background: transparent;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+
+#add-option:hover {
+  background: #eff6ff;
+}
+
+#error-msg {
+  color: #dc2626;
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+/* Vote / Results page */
+#vote-section,
+#results-section,
+#error-section {
+  margin-top: 16px;
+}
+
+#options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#options-list label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: normal;
+}
+
+#options-list label:hover {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+#vote-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#vote-btn:hover {
+  background: #1d4ed8;
+}
+
+#results-section canvas {
+  max-width: 500px;
+  margin: 0 auto;
+  display: block;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+}

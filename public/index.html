@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar Enquete</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Criar Enquete</h1>
+      <form id="poll-form">
+        <div class="form-group">
+          <label for="title">Título da enquete</label>
+          <input id="title" type="text" placeholder="Título da enquete" required>
+        </div>
+        <div class="form-group">
+          <label>Opções</label>
+          <div id="options-container">
+            <input type="text" class="option-input" placeholder="Opção 1">
+            <input type="text" class="option-input" placeholder="Opção 2">
+          </div>
+        </div>
+        <button type="button" id="add-option">+ Adicionar opção</button>
+        <button type="submit" class="btn-primary">Criar Enquete</button>
+        <div id="error-msg" hidden></div>
+      </form>
+    </div>
+  </div>
+  <script src="create.js"></script>
+</body>
+</html>
